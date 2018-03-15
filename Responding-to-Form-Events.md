@@ -10,7 +10,7 @@ The following are all the events emitted by the above directives:
 <dl class="dl-horizontal">
     <dt><code>formSubmit</code></dt>
     <dd>
-        Called after a form is submitted, but before it has been sent to the server. This submission can be cancelled by calling `event.preventDefault()`.
+        Called after a form is submitted, but before it has been sent to the server. This submission can be cancelled by calling 'event.preventDefault()'.
         <h5>Parameters:</h5>
         <code>submission</code>: The submission that was submitted.
     </dd>
