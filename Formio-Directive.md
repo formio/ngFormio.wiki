@@ -1,11 +1,3 @@
----
-title: formio Directive
-book: developer
-section: info
-chapter: angular
-slug: formio-directive
-weight: 20
----
 Form.io forms can be embedded direction into your angular application with one line of code. Simply pass in the name of the form to the directive and the formio module will render out the form for you. If you only pass in the form name, a form with default values will be rendered. This is useful for **Creating** new submissions.
 
 ```html
